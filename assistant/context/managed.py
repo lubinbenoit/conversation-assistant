@@ -41,8 +41,8 @@ Latest user message: "Please always write vectors in bold, like **v**."
 {"operations": [{"op": "add", "key": "vector_notation", "value": "Write vectors in bold, like **v**."}]}
 
 Current memory: {"vector_notation": "Write vectors in bold, like **v**."}
-Latest user message: "Actually, write vectors with an arrow on top instead of bold."
-{"operations": [{"op": "replace", "key": "vector_notation", "value": "Write vectors with an arrow on top instead of bold."}]}
+Latest user message: "Actually, write vectors with an arrow on top, like v⃗, instead of bold."
+{"operations": [{"op": "replace", "key": "vector_notation", "value": "Write vectors with an arrow on top, like v⃗."}]}
 
 Current memory: {"answer_language": "When answering, reply in French."}
 Latest user message: "You can go back to answering in English."

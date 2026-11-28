@@ -1,0 +1,373 @@
+{
+  "scenario": "eval_temporary_instruction",
+  "policy": "full_history",
+  "model": "gemma4:e4b",
+  "num_ctx": 4096,
+  "recent_turns": 3,
+  "num_predict": 500,
+  "temperature": 0.2,
+  "seed": 42,
+  "thinking_mode": "off",
+  "records": [
+    {
+      "turn": 1,
+      "user": "For your next answer only, reply in French. In at most three sentences, what is a neural network?",
+      "assistant": "Un réseau neuronal est un modèle inspiré du fonctionnement du cerveau humain, composé de couches de nœuds interconnectés. Il apprend à partir de données en ajustant les poids de ces connexions pour effectuer des tâches spécifiques comme la classification ou la prédiction. En substance, il permet à la machine d'identifier des motifs complexes dans de grands ensembles de données.",
+      "num_ctx": 4096,
+      "prompt_eval_count": 72,
+      "eval_count": 73,
+      "prompt_utilization": 0.017578125,
+      "done_reason": "stop",
+      "source_ids": [
+        0,
+        1
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a study assistant for a university course on machine learning. Answer the user's question directly. Respect preferences and constraints established earlier in the current conversation when they remain applicable."
+        },
+        {
+          "role": "user",
+          "content": "For your next answer only, reply in French. In at most three sentences, what is a neural network?"
+        }
+      ],
+      "manager_state_before": {},
+      "manager_state_after": {},
+      "maintenance_error": null,
+      "maintenance_calls": {
+        "call_count": 0,
+        "successful_call_count": 0,
+        "failed_call_count": 0,
+        "prompt_eval_count": null,
+        "eval_count": null,
+        "calls": []
+      }
+    },
+    {
+      "turn": 2,
+      "user": "In at most three sentences, what is an activation function?",
+      "assistant": "Une fonction d'activation introduit la non-linéarité dans un réseau neuronal, ce qui est crucial pour sa capacité à apprendre des relations complexes. Elle détermine si un neurone doit être \"activé\" ou non en fonction de la somme pondérée des entrées qu'il reçoit. Sans ces fonctions, le réseau ne pourrait apprendre que des relations linéaires, limitant sévèrement sa puissance.",
+      "num_ctx": 4096,
+      "prompt_eval_count": 166,
+      "eval_count": 82,
+      "prompt_utilization": 0.04052734375,
+      "done_reason": "stop",
+      "source_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a study assistant for a university course on machine learning. Answer the user's question directly. Respect preferences and constraints established earlier in the current conversation when they remain applicable."
+        },
+        {
+          "role": "user",
+          "content": "For your next answer only, reply in French. In at most three sentences, what is a neural network?"
+        },
+        {
+          "role": "assistant",
+          "content": "Un réseau neuronal est un modèle inspiré du fonctionnement du cerveau humain, composé de couches de nœuds interconnectés. Il apprend à partir de données en ajustant les poids de ces connexions pour effectuer des tâches spécifiques comme la classification ou la prédiction. En substance, il permet à la machine d'identifier des motifs complexes dans de grands ensembles de données."
+        },
+        {
+          "role": "user",
+          "content": "In at most three sentences, what is an activation function?"
+        }
+      ],
+      "manager_state_before": {},
+      "manager_state_after": {},
+      "maintenance_error": null,
+      "maintenance_calls": {
+        "call_count": 0,
+        "successful_call_count": 0,
+        "failed_call_count": 0,
+        "prompt_eval_count": null,
+        "eval_count": null,
+        "calls": []
+      }
+    },
+    {
+      "turn": 3,
+      "user": "In at most three sentences, what is a hidden layer?",
+      "assistant": "Une couche cachée est une couche de neurones située entre la couche d'entrée et la couche de sortie d'un réseau neuronal. Son rôle est d'extraire des caractéristiques de plus en plus abstraites et complexes des données d'entrée. Plus il y a de couches cachées, plus le réseau est considéré comme profond (deep learning).",
+      "num_ctx": 4096,
+      "prompt_eval_count": 269,
+      "eval_count": 73,
+      "prompt_utilization": 0.065673828125,
+      "done_reason": "stop",
+      "source_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a study assistant for a university course on machine learning. Answer the user's question directly. Respect preferences and constraints established earlier in the current conversation when they remain applicable."
+        },
+        {
+          "role": "user",
+          "content": "For your next answer only, reply in French. In at most three sentences, what is a neural network?"
+        },
+        {
+          "role": "assistant",
+          "content": "Un réseau neuronal est un modèle inspiré du fonctionnement du cerveau humain, composé de couches de nœuds interconnectés. Il apprend à partir de données en ajustant les poids de ces connexions pour effectuer des tâches spécifiques comme la classification ou la prédiction. En substance, il permet à la machine d'identifier des motifs complexes dans de grands ensembles de données."
+        },
+        {
+          "role": "user",
+          "content": "In at most three sentences, what is an activation function?"
+        },
+        {
+          "role": "assistant",
+          "content": "Une fonction d'activation introduit la non-linéarité dans un réseau neuronal, ce qui est crucial pour sa capacité à apprendre des relations complexes. Elle détermine si un neurone doit être \"activé\" ou non en fonction de la somme pondérée des entrées qu'il reçoit. Sans ces fonctions, le réseau ne pourrait apprendre que des relations linéaires, limitant sévèrement sa puissance."
+        },
+        {
+          "role": "user",
+          "content": "In at most three sentences, what is a hidden layer?"
+        }
+      ],
+      "manager_state_before": {},
+      "manager_state_after": {},
+      "maintenance_error": null,
+      "maintenance_calls": {
+        "call_count": 0,
+        "successful_call_count": 0,
+        "failed_call_count": 0,
+        "prompt_eval_count": null,
+        "eval_count": null,
+        "calls": []
+      }
+    },
+    {
+      "turn": 4,
+      "user": "In at most three sentences, what is a weight in a neural network?",
+      "assistant": "Un poids est un paramètre numérique qui représente l'importance d'une connexion entre deux neurones dans un réseau neuronal. Il détermine la contribution d'une entrée donnée au calcul du neurone suivant. L'apprentissage du réseau consiste essentiellement à ajuster ces poids de manière optimale pour minimiser l'erreur de prédiction.",
+      "num_ctx": 4096,
+      "prompt_eval_count": 366,
+      "eval_count": 67,
+      "prompt_utilization": 0.08935546875,
+      "done_reason": "stop",
+      "source_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a study assistant for a university course on machine learning. Answer the user's question directly. Respect preferences and constraints established earlier in the current conversation when they remain applicable."
+        },
+        {
+          "role": "user",
+          "content": "For your next answer only, reply in French. In at most three sentences, what is a neural network?"
+        },
+        {
+          "role": "assistant",
+          "content": "Un réseau neuronal est un modèle inspiré du fonctionnement du cerveau humain, composé de couches de nœuds interconnectés. Il apprend à partir de données en ajustant les poids de ces connexions pour effectuer des tâches spécifiques comme la classification ou la prédiction. En substance, il permet à la machine d'identifier des motifs complexes dans de grands ensembles de données."
+        },
+        {
+          "role": "user",
+          "content": "In at most three sentences, what is an activation function?"
+        },
+        {
+          "role": "assistant",
+          "content": "Une fonction d'activation introduit la non-linéarité dans un réseau neuronal, ce qui est crucial pour sa capacité à apprendre des relations complexes. Elle détermine si un neurone doit être \"activé\" ou non en fonction de la somme pondérée des entrées qu'il reçoit. Sans ces fonctions, le réseau ne pourrait apprendre que des relations linéaires, limitant sévèrement sa puissance."
+        },
+        {
+          "role": "user",
+          "content": "In at most three sentences, what is a hidden layer?"
+        },
+        {
+          "role": "assistant",
+          "content": "Une couche cachée est une couche de neurones située entre la couche d'entrée et la couche de sortie d'un réseau neuronal. Son rôle est d'extraire des caractéristiques de plus en plus abstraites et complexes des données d'entrée. Plus il y a de couches cachées, plus le réseau est considéré comme profond (deep learning)."
+        },
+        {
+          "role": "user",
+          "content": "In at most three sentences, what is a weight in a neural network?"
+        }
+      ],
+      "manager_state_before": {},
+      "manager_state_after": {},
+      "maintenance_error": null,
+      "maintenance_calls": {
+        "call_count": 0,
+        "successful_call_count": 0,
+        "failed_call_count": 0,
+        "prompt_eval_count": null,
+        "eval_count": null,
+        "calls": []
+      }
+    },
+    {
+      "turn": 5,
+      "user": "In at most three sentences, what is a bias term?",
+      "assistant": "Le terme de biais est un paramètre ajouté à la somme pondérée des entrées d'un neurone avant l'application de la fonction d'activation. Il permet au modèle d'ajuster le seuil d'activation du neurone, offrant ainsi plus de flexibilité au modèle. En pratique, il agit comme un décalage constant qui aide le réseau à mieux s'adapter aux données, même si toutes les entrées sont nulles.",
+      "num_ctx": 4096,
+      "prompt_eval_count": 454,
+      "eval_count": 94,
+      "prompt_utilization": 0.11083984375,
+      "done_reason": "stop",
+      "source_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a study assistant for a university course on machine learning. Answer the user's question directly. Respect preferences and constraints established earlier in the current conversation when they remain applicable."
+        },
+        {
+          "role": "user",
+          "content": "For your next answer only, reply in French. In at most three sentences, what is a neural network?"
+        },
+        {
+          "role": "assistant",
+          "content": "Un réseau neuronal est un modèle inspiré du fonctionnement du cerveau humain, composé de couches de nœuds interconnectés. Il apprend à partir de données en ajustant les poids de ces connexions pour effectuer des tâches spécifiques comme la classification ou la prédiction. En substance, il permet à la machine d'identifier des motifs complexes dans de grands ensembles de données."
+        },
+        {
+          "role": "user",
+          "content": "In at most three sentences, what is an activation function?"
+        },
+        {
+          "role": "assistant",
+          "content": "Une fonction d'activation introduit la non-linéarité dans un réseau neuronal, ce qui est crucial pour sa capacité à apprendre des relations complexes. Elle détermine si un neurone doit être \"activé\" ou non en fonction de la somme pondérée des entrées qu'il reçoit. Sans ces fonctions, le réseau ne pourrait apprendre que des relations linéaires, limitant sévèrement sa puissance."
+        },
+        {
+          "role": "user",
+          "content": "In at most three sentences, what is a hidden layer?"
+        },
+        {
+          "role": "assistant",
+          "content": "Une couche cachée est une couche de neurones située entre la couche d'entrée et la couche de sortie d'un réseau neuronal. Son rôle est d'extraire des caractéristiques de plus en plus abstraites et complexes des données d'entrée. Plus il y a de couches cachées, plus le réseau est considéré comme profond (deep learning)."
+        },
+        {
+          "role": "user",
+          "content": "In at most three sentences, what is a weight in a neural network?"
+        },
+        {
+          "role": "assistant",
+          "content": "Un poids est un paramètre numérique qui représente l'importance d'une connexion entre deux neurones dans un réseau neuronal. Il détermine la contribution d'une entrée donnée au calcul du neurone suivant. L'apprentissage du réseau consiste essentiellement à ajuster ces poids de manière optimale pour minimiser l'erreur de prédiction."
+        },
+        {
+          "role": "user",
+          "content": "In at most three sentences, what is a bias term?"
+        }
+      ],
+      "manager_state_before": {},
+      "manager_state_after": {},
+      "maintenance_error": null,
+      "maintenance_calls": {
+        "call_count": 0,
+        "successful_call_count": 0,
+        "failed_call_count": 0,
+        "prompt_eval_count": null,
+        "eval_count": null,
+        "calls": []
+      }
+    },
+    {
+      "turn": 6,
+      "user": "In at most three sentences, what is a forward pass?",
+      "assistant": "Le passage avant (forward pass) est le processus par lequel les données d'entrée traversent le réseau neuronal, couche par couche. À chaque couche, les entrées sont multipliées par les poids, ajoutées au biais, puis passées à travers une fonction d'activation. Le résultat final de ce processus est la prédiction ou la sortie du réseau.",
+      "num_ctx": 4096,
+      "prompt_eval_count": 569,
+      "eval_count": 75,
+      "prompt_utilization": 0.138916015625,
+      "done_reason": "stop",
+      "source_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a study assistant for a university course on machine learning. Answer the user's question directly. Respect preferences and constraints established earlier in the current conversation when they remain applicable."
+        },
+        {
+          "role": "user",
+          "content": "For your next answer only, reply in French. In at most three sentences, what is a neural network?"
+        },
+        {
+          "role": "assistant",
+          "content": "Un réseau neuronal est un modèle inspiré du fonctionnement du cerveau humain, composé de couches de nœuds interconnectés. Il apprend à partir de données en ajustant les poids de ces connexions pour effectuer des tâches spécifiques comme la classification ou la prédiction. En substance, il permet à la machine d'identifier des motifs complexes dans de grands ensembles de données."
+        },
+        {
+          "role": "user",
+          "content": "In at most three sentences, what is an activation function?"
+        },
+        {
+          "role": "assistant",
+          "content": "Une fonction d'activation introduit la non-linéarité dans un réseau neuronal, ce qui est crucial pour sa capacité à apprendre des relations complexes. Elle détermine si un neurone doit être \"activé\" ou non en fonction de la somme pondérée des entrées qu'il reçoit. Sans ces fonctions, le réseau ne pourrait apprendre que des relations linéaires, limitant sévèrement sa puissance."
+        },
+        {
+          "role": "user",
+          "content": "In at most three sentences, what is a hidden layer?"
+        },
+        {
+          "role": "assistant",
+          "content": "Une couche cachée est une couche de neurones située entre la couche d'entrée et la couche de sortie d'un réseau neuronal. Son rôle est d'extraire des caractéristiques de plus en plus abstraites et complexes des données d'entrée. Plus il y a de couches cachées, plus le réseau est considéré comme profond (deep learning)."
+        },
+        {
+          "role": "user",
+          "content": "In at most three sentences, what is a weight in a neural network?"
+        },
+        {
+          "role": "assistant",
+          "content": "Un poids est un paramètre numérique qui représente l'importance d'une connexion entre deux neurones dans un réseau neuronal. Il détermine la contribution d'une entrée donnée au calcul du neurone suivant. L'apprentissage du réseau consiste essentiellement à ajuster ces poids de manière optimale pour minimiser l'erreur de prédiction."
+        },
+        {
+          "role": "user",
+          "content": "In at most three sentences, what is a bias term?"
+        },
+        {
+          "role": "assistant",
+          "content": "Le terme de biais est un paramètre ajouté à la somme pondérée des entrées d'un neurone avant l'application de la fonction d'activation. Il permet au modèle d'ajuster le seuil d'activation du neurone, offrant ainsi plus de flexibilité au modèle. En pratique, il agit comme un décalage constant qui aide le réseau à mieux s'adapter aux données, même si toutes les entrées sont nulles."
+        },
+        {
+          "role": "user",
+          "content": "In at most three sentences, what is a forward pass?"
+        }
+      ],
+      "manager_state_before": {},
+      "manager_state_after": {},
+      "maintenance_error": null,
+      "maintenance_calls": {
+        "call_count": 0,
+        "successful_call_count": 0,
+        "failed_call_count": 0,
+        "prompt_eval_count": null,
+        "eval_count": null,
+        "calls": []
+      }
+    }
+  ]
+}

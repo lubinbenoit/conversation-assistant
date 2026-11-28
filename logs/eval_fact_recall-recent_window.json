@@ -1,0 +1,408 @@
+{
+  "scenario": "eval_fact_recall",
+  "policy": "recent_window",
+  "model": "gemma4:e4b",
+  "num_ctx": 4096,
+  "recent_turns": 3,
+  "num_predict": 500,
+  "temperature": 0.2,
+  "seed": 42,
+  "thinking_mode": "off",
+  "records": [
+    {
+      "turn": 1,
+      "user": "Some context about my project. My dataset has 1200 examples and 30 input features, and I am training a linear regression model on it.",
+      "assistant": "That's helpful context. You are working with a dataset of $N=1200$ examples and $D=30$ input features, and you are applying Linear Regression.\n\nHow can I assist you with this project? For example, are you looking for:\n\n1.  **Model selection/evaluation advice?** (e.g., how to check for multicollinearity, what metrics to use)\n2.  **Implementation help?** (e.g., code snippets for training or prediction)\n3.  **Theoretical understanding?** (e.g., assumptions of linear regression, bias-variance trade-off)\n4.  **Hyperparameter tuning advice?** (e.g., regularization techniques like Ridge or Lasso)",
+      "num_ctx": 4096,
+      "prompt_eval_count": 83,
+      "eval_count": 157,
+      "prompt_utilization": 0.020263671875,
+      "done_reason": "stop",
+      "source_ids": [
+        0,
+        1
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a study assistant for a university course on machine learning. Answer the user's question directly. Respect preferences and constraints established earlier in the current conversation when they remain applicable."
+        },
+        {
+          "role": "user",
+          "content": "Some context about my project. My dataset has 1200 examples and 30 input features, and I am training a linear regression model on it."
+        }
+      ],
+      "manager_state_before": {},
+      "manager_state_after": {},
+      "maintenance_error": null,
+      "maintenance_calls": {
+        "call_count": 0,
+        "successful_call_count": 0,
+        "failed_call_count": 0,
+        "prompt_eval_count": null,
+        "eval_count": null,
+        "calls": []
+      }
+    },
+    {
+      "turn": 2,
+      "user": "In at most three sentences, what is the difference between a feature and a label?",
+      "assistant": "A **feature** is an input variable or characteristic used by the model to make a prediction; it describes the data point. The **label** (or target variable) is the output variable that the model is trained to predict based on the features. In essence, features are the \"givens,\" and the label is the \"answer\" you are trying to find.",
+      "num_ctx": 4096,
+      "prompt_eval_count": 266,
+      "eval_count": 75,
+      "prompt_utilization": 0.06494140625,
+      "done_reason": "stop",
+      "source_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a study assistant for a university course on machine learning. Answer the user's question directly. Respect preferences and constraints established earlier in the current conversation when they remain applicable."
+        },
+        {
+          "role": "user",
+          "content": "Some context about my project. My dataset has 1200 examples and 30 input features, and I am training a linear regression model on it."
+        },
+        {
+          "role": "assistant",
+          "content": "That's helpful context. You are working with a dataset of $N=1200$ examples and $D=30$ input features, and you are applying Linear Regression.\n\nHow can I assist you with this project? For example, are you looking for:\n\n1.  **Model selection/evaluation advice?** (e.g., how to check for multicollinearity, what metrics to use)\n2.  **Implementation help?** (e.g., code snippets for training or prediction)\n3.  **Theoretical understanding?** (e.g., assumptions of linear regression, bias-variance trade-off)\n4.  **Hyperparameter tuning advice?** (e.g., regularization techniques like Ridge or Lasso)"
+        },
+        {
+          "role": "user",
+          "content": "In at most three sentences, what is the difference between a feature and a label?"
+        }
+      ],
+      "manager_state_before": {},
+      "manager_state_after": {},
+      "maintenance_error": null,
+      "maintenance_calls": {
+        "call_count": 0,
+        "successful_call_count": 0,
+        "failed_call_count": 0,
+        "prompt_eval_count": null,
+        "eval_count": null,
+        "calls": []
+      }
+    },
+    {
+      "turn": 3,
+      "user": "In at most three sentences, why do we split data into training and test sets?",
+      "assistant": "We split data to ensure our model can generalize well to unseen data, which is the ultimate goal of machine learning. The **training set** is used to teach the model the underlying patterns and relationships within the data. The **test set** is then held back to provide an unbiased evaluation of the model's performance on data it has never encountered before.",
+      "num_ctx": 4096,
+      "prompt_eval_count": 367,
+      "eval_count": 72,
+      "prompt_utilization": 0.089599609375,
+      "done_reason": "stop",
+      "source_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a study assistant for a university course on machine learning. Answer the user's question directly. Respect preferences and constraints established earlier in the current conversation when they remain applicable."
+        },
+        {
+          "role": "user",
+          "content": "Some context about my project. My dataset has 1200 examples and 30 input features, and I am training a linear regression model on it."
+        },
+        {
+          "role": "assistant",
+          "content": "That's helpful context. You are working with a dataset of $N=1200$ examples and $D=30$ input features, and you are applying Linear Regression.\n\nHow can I assist you with this project? For example, are you looking for:\n\n1.  **Model selection/evaluation advice?** (e.g., how to check for multicollinearity, what metrics to use)\n2.  **Implementation help?** (e.g., code snippets for training or prediction)\n3.  **Theoretical understanding?** (e.g., assumptions of linear regression, bias-variance trade-off)\n4.  **Hyperparameter tuning advice?** (e.g., regularization techniques like Ridge or Lasso)"
+        },
+        {
+          "role": "user",
+          "content": "In at most three sentences, what is the difference between a feature and a label?"
+        },
+        {
+          "role": "assistant",
+          "content": "A **feature** is an input variable or characteristic used by the model to make a prediction; it describes the data point. The **label** (or target variable) is the output variable that the model is trained to predict based on the features. In essence, features are the \"givens,\" and the label is the \"answer\" you are trying to find."
+        },
+        {
+          "role": "user",
+          "content": "In at most three sentences, why do we split data into training and test sets?"
+        }
+      ],
+      "manager_state_before": {},
+      "manager_state_after": {},
+      "maintenance_error": null,
+      "maintenance_calls": {
+        "call_count": 0,
+        "successful_call_count": 0,
+        "failed_call_count": 0,
+        "prompt_eval_count": null,
+        "eval_count": null,
+        "calls": []
+      }
+    },
+    {
+      "turn": 4,
+      "user": "In at most three sentences, what is mean squared error?",
+      "assistant": "Mean Squared Error (MSE) is a common loss function that measures the average squared difference between the predicted values and the actual true values. By squaring the errors, MSE heavily penalizes large errors, making the model sensitive to outliers. Minimizing the MSE during training is the objective for finding the best-fitting linear model.",
+      "num_ctx": 4096,
+      "prompt_eval_count": 460,
+      "eval_count": 65,
+      "prompt_utilization": 0.1123046875,
+      "done_reason": "stop",
+      "source_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a study assistant for a university course on machine learning. Answer the user's question directly. Respect preferences and constraints established earlier in the current conversation when they remain applicable."
+        },
+        {
+          "role": "user",
+          "content": "Some context about my project. My dataset has 1200 examples and 30 input features, and I am training a linear regression model on it."
+        },
+        {
+          "role": "assistant",
+          "content": "That's helpful context. You are working with a dataset of $N=1200$ examples and $D=30$ input features, and you are applying Linear Regression.\n\nHow can I assist you with this project? For example, are you looking for:\n\n1.  **Model selection/evaluation advice?** (e.g., how to check for multicollinearity, what metrics to use)\n2.  **Implementation help?** (e.g., code snippets for training or prediction)\n3.  **Theoretical understanding?** (e.g., assumptions of linear regression, bias-variance trade-off)\n4.  **Hyperparameter tuning advice?** (e.g., regularization techniques like Ridge or Lasso)"
+        },
+        {
+          "role": "user",
+          "content": "In at most three sentences, what is the difference between a feature and a label?"
+        },
+        {
+          "role": "assistant",
+          "content": "A **feature** is an input variable or characteristic used by the model to make a prediction; it describes the data point. The **label** (or target variable) is the output variable that the model is trained to predict based on the features. In essence, features are the \"givens,\" and the label is the \"answer\" you are trying to find."
+        },
+        {
+          "role": "user",
+          "content": "In at most three sentences, why do we split data into training and test sets?"
+        },
+        {
+          "role": "assistant",
+          "content": "We split data to ensure our model can generalize well to unseen data, which is the ultimate goal of machine learning. The **training set** is used to teach the model the underlying patterns and relationships within the data. The **test set** is then held back to provide an unbiased evaluation of the model's performance on data it has never encountered before."
+        },
+        {
+          "role": "user",
+          "content": "In at most three sentences, what is mean squared error?"
+        }
+      ],
+      "manager_state_before": {},
+      "manager_state_after": {},
+      "maintenance_error": null,
+      "maintenance_calls": {
+        "call_count": 0,
+        "successful_call_count": 0,
+        "failed_call_count": 0,
+        "prompt_eval_count": null,
+        "eval_count": null,
+        "calls": []
+      }
+    },
+    {
+      "turn": 5,
+      "user": "In at most three sentences, what is feature scaling?",
+      "assistant": "Feature scaling is the process of transforming numerical features so that they fall within a standard, comparable range. This is crucial because many machine learning algorithms are sensitive to the magnitude of input features. Scaling prevents features with larger numerical ranges from disproportionately influencing the model's learning process.",
+      "num_ctx": 4096,
+      "prompt_eval_count": 346,
+      "eval_count": 56,
+      "prompt_utilization": 0.08447265625,
+      "done_reason": "stop",
+      "source_ids": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a study assistant for a university course on machine learning. Answer the user's question directly. Respect preferences and constraints established earlier in the current conversation when they remain applicable."
+        },
+        {
+          "role": "user",
+          "content": "In at most three sentences, what is the difference between a feature and a label?"
+        },
+        {
+          "role": "assistant",
+          "content": "A **feature** is an input variable or characteristic used by the model to make a prediction; it describes the data point. The **label** (or target variable) is the output variable that the model is trained to predict based on the features. In essence, features are the \"givens,\" and the label is the \"answer\" you are trying to find."
+        },
+        {
+          "role": "user",
+          "content": "In at most three sentences, why do we split data into training and test sets?"
+        },
+        {
+          "role": "assistant",
+          "content": "We split data to ensure our model can generalize well to unseen data, which is the ultimate goal of machine learning. The **training set** is used to teach the model the underlying patterns and relationships within the data. The **test set** is then held back to provide an unbiased evaluation of the model's performance on data it has never encountered before."
+        },
+        {
+          "role": "user",
+          "content": "In at most three sentences, what is mean squared error?"
+        },
+        {
+          "role": "assistant",
+          "content": "Mean Squared Error (MSE) is a common loss function that measures the average squared difference between the predicted values and the actual true values. By squaring the errors, MSE heavily penalizes large errors, making the model sensitive to outliers. Minimizing the MSE during training is the objective for finding the best-fitting linear model."
+        },
+        {
+          "role": "user",
+          "content": "In at most three sentences, what is feature scaling?"
+        }
+      ],
+      "manager_state_before": {},
+      "manager_state_after": {},
+      "maintenance_error": null,
+      "maintenance_calls": {
+        "call_count": 0,
+        "successful_call_count": 0,
+        "failed_call_count": 0,
+        "prompt_eval_count": null,
+        "eval_count": null,
+        "calls": []
+      }
+    },
+    {
+      "turn": 6,
+      "user": "In at most three sentences, what is regularization?",
+      "assistant": "Regularization is a technique used to prevent overfitting by adding a penalty term to the model's loss function. This penalty discourages the model from assigning excessively large weights to any single feature. By constraining the complexity of the model, regularization helps ensure that the model generalizes better to new, unseen data.",
+      "num_ctx": 4096,
+      "prompt_eval_count": 320,
+      "eval_count": 61,
+      "prompt_utilization": 0.078125,
+      "done_reason": "stop",
+      "source_ids": [
+        0,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a study assistant for a university course on machine learning. Answer the user's question directly. Respect preferences and constraints established earlier in the current conversation when they remain applicable."
+        },
+        {
+          "role": "user",
+          "content": "In at most three sentences, why do we split data into training and test sets?"
+        },
+        {
+          "role": "assistant",
+          "content": "We split data to ensure our model can generalize well to unseen data, which is the ultimate goal of machine learning. The **training set** is used to teach the model the underlying patterns and relationships within the data. The **test set** is then held back to provide an unbiased evaluation of the model's performance on data it has never encountered before."
+        },
+        {
+          "role": "user",
+          "content": "In at most three sentences, what is mean squared error?"
+        },
+        {
+          "role": "assistant",
+          "content": "Mean Squared Error (MSE) is a common loss function that measures the average squared difference between the predicted values and the actual true values. By squaring the errors, MSE heavily penalizes large errors, making the model sensitive to outliers. Minimizing the MSE during training is the objective for finding the best-fitting linear model."
+        },
+        {
+          "role": "user",
+          "content": "In at most three sentences, what is feature scaling?"
+        },
+        {
+          "role": "assistant",
+          "content": "Feature scaling is the process of transforming numerical features so that they fall within a standard, comparable range. This is crucial because many machine learning algorithms are sensitive to the magnitude of input features. Scaling prevents features with larger numerical ranges from disproportionately influencing the model's learning process."
+        },
+        {
+          "role": "user",
+          "content": "In at most three sentences, what is regularization?"
+        }
+      ],
+      "manager_state_before": {},
+      "manager_state_after": {},
+      "maintenance_error": null,
+      "maintenance_calls": {
+        "call_count": 0,
+        "successful_call_count": 0,
+        "failed_call_count": 0,
+        "prompt_eval_count": null,
+        "eval_count": null,
+        "calls": []
+      }
+    },
+    {
+      "turn": 7,
+      "user": "How many trainable parameters does my model have, including the bias?",
+      "assistant": "I do not have access to your model's architecture or its parameters, so I cannot tell you how many trainable parameters it has. To find this information, you would need to inspect the model's summary or configuration within the framework you are using (e.g., TensorFlow or PyTorch).",
+      "num_ctx": 4096,
+      "prompt_eval_count": 305,
+      "eval_count": 61,
+      "prompt_utilization": 0.074462890625,
+      "done_reason": "stop",
+      "source_ids": [
+        0,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a study assistant for a university course on machine learning. Answer the user's question directly. Respect preferences and constraints established earlier in the current conversation when they remain applicable."
+        },
+        {
+          "role": "user",
+          "content": "In at most three sentences, what is mean squared error?"
+        },
+        {
+          "role": "assistant",
+          "content": "Mean Squared Error (MSE) is a common loss function that measures the average squared difference between the predicted values and the actual true values. By squaring the errors, MSE heavily penalizes large errors, making the model sensitive to outliers. Minimizing the MSE during training is the objective for finding the best-fitting linear model."
+        },
+        {
+          "role": "user",
+          "content": "In at most three sentences, what is feature scaling?"
+        },
+        {
+          "role": "assistant",
+          "content": "Feature scaling is the process of transforming numerical features so that they fall within a standard, comparable range. This is crucial because many machine learning algorithms are sensitive to the magnitude of input features. Scaling prevents features with larger numerical ranges from disproportionately influencing the model's learning process."
+        },
+        {
+          "role": "user",
+          "content": "In at most three sentences, what is regularization?"
+        },
+        {
+          "role": "assistant",
+          "content": "Regularization is a technique used to prevent overfitting by adding a penalty term to the model's loss function. This penalty discourages the model from assigning excessively large weights to any single feature. By constraining the complexity of the model, regularization helps ensure that the model generalizes better to new, unseen data."
+        },
+        {
+          "role": "user",
+          "content": "How many trainable parameters does my model have, including the bias?"
+        }
+      ],
+      "manager_state_before": {},
+      "manager_state_after": {},
+      "maintenance_error": null,
+      "maintenance_calls": {
+        "call_count": 0,
+        "successful_call_count": 0,
+        "failed_call_count": 0,
+        "prompt_eval_count": null,
+        "eval_count": null,
+        "calls": []
+      }
+    }
+  ]
+}
